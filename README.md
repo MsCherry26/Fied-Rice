@@ -1,0 +1,1 @@
+Apps - Alacritty, Foot, Yazi, Neovim, Mangowc, I3, feh, swaybg, waybar, polybar, fuzzel, rofi, btop, fastfetch
